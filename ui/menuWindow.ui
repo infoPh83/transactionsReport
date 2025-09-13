@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>menuWindow</class>
+ <widget class="QMainWindow" name="menuWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>File</string>
+    </property>
+    <addaction name="actionOpen"/>
+    <addaction name="actionSaveCurrent"/>
+    <addaction name="actionSave"/>
+    <addaction name="separator"/>
+    <addaction name="actionQuit"/>
+   </widget>
+   <widget class="QMenu" name="menuManage_Categories">
+    <property name="title">
+     <string>Manage Categories</string>
+    </property>
+    <addaction name="actionCategories_Manager"/>
+    <addaction name="actionImport_Categories"/>
+    <addaction name="actionExport_Categories"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuManage_Categories"/>
+  </widget>
+  <action name="actionOpen">
+   <property name="text">
+    <string>Open..</string>
+   </property>
+  </action>
+  <action name="actionSave">
+   <property name="text">
+    <string>Save as..</string>
+   </property>
+  </action>
+  <action name="actionExport">
+   <property name="text">
+    <string>Export..</string>
+   </property>
+  </action>
+  <action name="actionQuit">
+   <property name="text">
+    <string>Quit</string>
+   </property>
+  </action>
+  <action name="actionimport_bank_statement">
+   <property name="text">
+    <string>import bank statement..</string>
+   </property>
+  </action>
+  <action name="actionimport_categories">
+   <property name="text">
+    <string>import categories..</string>
+   </property>
+  </action>
+  <action name="actionCategories_Manager">
+   <property name="text">
+    <string>Categories Manager</string>
+   </property>
+  </action>
+  <action name="actionImport_Categories">
+   <property name="text">
+    <string>Import Categories</string>
+   </property>
+  </action>
+  <action name="actionExport_Categories">
+   <property name="text">
+    <string>Export Categories</string>
+   </property>
+  </action>
+  <action name="actionSaveCurrent">
+   <property name="text">
+    <string>Save</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

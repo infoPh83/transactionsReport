@@ -1,0 +1,54 @@
+C:\Users\simon\AppData\Roaming\LibreOffice\4\user\Scripts\python
+r"C:/Users/simon/AppData/Roaming/LibreOffice/4\user/Scripts/python/images"
+soffice --accept="socket,host=localhost,port=2002;urp;"
+
+
+C:\Users\simon\AppData\Roaming\Python\Python310\site-packages\qt5_applications\Qt\bin\designer.exe
+
+
+
+
+
+D:
+cd "D:\Python playfolder\bankStatement project\App\ui"
+
+pyuic5 my_Ui.ui -o my_interface.py
+pyuic5 saveSpreadsheet.ui -o saveInterface.py
+pyuic5 menuWindow.ui -o menuWindow.py
+python myApp.py
+
+
+use this when py1t5 not in path:
+
+python -m PyQt5.uic.pyuic saveSpreadsheet.ui -o saveInterface.py
+python -m PyQt5.uic.pyuic my_Ui.ui -o my_interface.py
+
+
+
+pyinstaller BankStatementAnalyzer.spec
+
+
+to push to github. Install git:  https://git-scm.com/download/win
+
+INITIALISE
+git init
+git add .
+git commit -m "Initial commit"
+///
+git remote add origin https://github.com/yourusername/projectName.git
+git branch -M main
+git push -u origin main
+
+
+PUSH A VERSION
+
+git add .
+git commit -m "Describe your changes"
+git push
+
+ON OTHER DEVICES
+First time to copy all repository
+git clone https://github.com/yourusername/projectName.git
+
+then PULL to get the updates
+git pull (it's already associated with the project)
